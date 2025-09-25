@@ -1,4 +1,3 @@
-# powerlab/models/clase_grupal.py
 from typing import List, Dict, Optional
 from .instructor import Instructor
 

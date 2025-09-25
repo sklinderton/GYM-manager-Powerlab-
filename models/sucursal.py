@@ -1,4 +1,3 @@
-# powerlab/models/sucursal.py
 from typing import Dict
 
 class Sucursal:

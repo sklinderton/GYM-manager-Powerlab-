@@ -1,8 +1,6 @@
-# powerlab/models/medicion.py
 from datetime import date
 from typing import Optional, Dict
-from services.metrics import IMetricsCalculator  # import usado solo en factory
-# Nota: si mueves services/ fuera de PYTHONPATH ajusta imports.
+from services.metrics import IMetricsCalculator
 
 class Medicion:
     def __init__(self,

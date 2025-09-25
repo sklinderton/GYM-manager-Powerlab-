@@ -1,4 +1,3 @@
-# powerlab/models/__init__.py
 from .sucursal import Sucursal
 from .instructor import Instructor
 from .cliente import Cliente

@@ -1,4 +1,3 @@
-# powerlab/models/ejercicio.py
 from typing import Dict
 
 class Ejercicio:

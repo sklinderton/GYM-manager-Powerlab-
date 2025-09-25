@@ -1,4 +1,3 @@
-# powerlab/models/rutina.py
 from typing import List
 from .ejercicio import Ejercicio
 

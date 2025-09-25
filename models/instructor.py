@@ -1,4 +1,3 @@
-# powerlab/models/instructor.py
 from datetime import date
 from typing import List, Dict, Optional
 
